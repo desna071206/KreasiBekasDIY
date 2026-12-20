@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pink_primary">#F48FB1</color>
+    <color name="pink_dark">#C2185B</color>
+    <color name="heart">#8E2A4F</color>
+    <color name="bg_pink">#FFF5F8</color>
+    <color name="stroke_pink">#F8D0DF</color>
+    <color name="pink_soft">#FCE4EC</color>
+    <color name="green_soft">#E8F5E9</color>
+    <color name="green_dark">#2E7D32</color>
+    <color name="text_dark">#2B2B2B</color>
+    <color name="text_gray">#7A7A7A</color>
+    <color name="white">#FFFFFF</color>
+</resources>

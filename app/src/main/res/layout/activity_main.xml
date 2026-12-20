@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_pink">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="20dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/tvKicker" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/pink_dark" android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_dark" android:textSize="26sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:visibility="gone" android:textColor="@color/text_gray" android:textSize="12sp" />
+        </LinearLayout>
+        <ImageView android:id="@+id/btnHeader" android:layout_width="42dp" android:layout_height="42dp"
+            android:padding="10dp" android:background="@drawable/bg_circle_soft"
+            android:src="@drawable/ic_heart_outline" android:contentDescription="Tersimpan" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/controls" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="14dp">
+        <EditText android:id="@+id/etSearch" android:layout_width="match_parent" android:layout_height="46dp"
+            android:background="@drawable/bg_search" android:drawableStart="@drawable/ic_search"
+            android:drawablePadding="8dp" android:paddingStart="14dp" android:paddingEnd="14dp"
+            android:hint="Cari ide kerajinan..." android:inputType="text" android:maxLines="1"
+            android:textSize="13sp" />
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:scrollbars="none">
+            <com.google.android.material.chip.ChipGroup android:id="@+id/chipGroup"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                app:singleLine="true" app:singleSelection="true" app:selectionRequired="true" />
+        </HorizontalScrollView>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Ide kreatif untukmu" android:textColor="@color/text_dark"
+                android:textSize="15sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvCount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_gray" android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/bannerSaved" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="20dp" android:background="@drawable/bg_banner" android:orientation="vertical"
+        android:padding="14dp" android:visibility="gone">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🍃 Dari barang lama, jadi cerita baru." android:textColor="@color/green_dark"
+            android:textSize="12sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Pilih satu ide dan mulai berkreasi!" android:textColor="@color/green_dark" android:textSize="11sp" />
+    </LinearLayout>
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/recycler"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:clipToPadding="false" android:padding="20dp" />
+        <TextView android:id="@+id/tvEmpty" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center" android:gravity="center" android:visibility="gone"
+            android:textColor="@color/text_gray" android:textSize="13sp" />
+        <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center" android:visibility="gone" />
+    </FrameLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/bottomNav"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/white" app:menu="@menu/bottom_nav"
+        app:itemIconTint="@color/nav_tint" app:itemTextColor="@color/nav_tint"
+        app:labelVisibilityMode="labeled" />
+</LinearLayout>

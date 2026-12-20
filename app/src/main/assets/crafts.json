@@ -1,0 +1,1000 @@
+{
+ "status": "success",
+ "count": 42,
+ "data": [
+  {
+   "id": "1",
+   "title": "Pot Bunga Kucing dari Botol Plastik",
+   "category": "Botol Plastik",
+   "difficulty": "Mudah",
+   "duration": 25,
+   "emoji": "🪴",
+   "tools": [
+    "Gunting",
+    "Spidol",
+    "Cat akrilik & kuas"
+   ],
+   "materials": [
+    "1 botol plastik bekas ukuran 1,5 L",
+    "Tanah dan tanaman kecil"
+   ],
+   "steps": [
+    "Cuci & buat pola|Bersihkan botol, lalu gambar pola telinga.",
+    "Potong dengan hati-hati|Ikuti pola dan rapikan bagian tepinya.",
+    "Cat & hias wajah kucing|Warnai botol, gambar mata, lalu keringkan.",
+    "Tanam & pajang|Isi tanah, beri tanaman, dan siram sedikit."
+   ],
+   "image": "craft_01"
+  },
+  {
+   "id": "2",
+   "title": "Organizer Meja Belajar dari Kardus Bekas",
+   "category": "Kardus",
+   "difficulty": "Sedang",
+   "duration": 40,
+   "emoji": "📦",
+   "tools": [
+    "Cutter",
+    "Penggaris",
+    "Lem tembak"
+   ],
+   "materials": [
+    "Kardus bekas yang tebal",
+    "Kertas kado atau kertas warna"
+   ],
+   "steps": [
+    "Ukur & gambar pola|Tentukan ukuran sekat sesuai alat tulismu.",
+    "Potong kardus|Potong dengan cutter mengikuti garis penggaris.",
+    "Rakit & rekatkan|Susun sekat dan rekatkan dengan lem tembak.",
+    "Bungkus & hias|Tempel kertas kado agar tampil rapi dan cantik."
+   ],
+   "image": "craft_02"
+  },
+  {
+   "id": "3",
+   "title": "Tempat Pensil Estetik dari Kaleng Susu",
+   "category": "Kaleng",
+   "difficulty": "Mudah",
+   "duration": 20,
+   "emoji": "🥫",
+   "tools": [
+    "Gunting",
+    "Kuas",
+    "Amplas"
+   ],
+   "materials": [
+    "1 kaleng susu bekas",
+    "Cat akrilik",
+    "Pita atau stiker hias"
+   ],
+   "steps": [
+    "Bersihkan kaleng|Cuci, keringkan, dan amplas bagian tepi yang tajam.",
+    "Cat dasar|Lapisi kaleng dengan cat akrilik hingga rata.",
+    "Hias|Tambahkan gambar, stiker, atau pita sesukamu.",
+    "Keringkan|Diamkan 30 menit lalu isi dengan pensil."
+   ],
+   "image": "craft_03"
+  },
+  {
+   "id": "4",
+   "title": "Tas Belanja dari Kain Perca",
+   "category": "Kain Perca",
+   "difficulty": "Sedang",
+   "duration": 60,
+   "emoji": "🧵",
+   "tools": [
+    "Gunting kain",
+    "Jarum & benang",
+    "Penggaris"
+   ],
+   "materials": [
+    "Kain perca beberapa warna",
+    "Kain untuk tali tas"
+   ],
+   "steps": [
+    "Potong kain|Potong perca menjadi persegi berukuran sama.",
+    "Susun motif|Atur warna perca sesuai selera.",
+    "Jahit|Jahit perca menjadi satu lembar lalu bentuk menjadi tas.",
+    "Pasang tali|Jahit tali di sisi atas tas dengan kuat."
+   ],
+   "image": "craft_04"
+  },
+  {
+   "id": "5",
+   "title": "Celengan Lucu dari Botol Plastik",
+   "category": "Botol Plastik",
+   "difficulty": "Mudah",
+   "duration": 30,
+   "emoji": "🐷",
+   "tools": [
+    "Cutter",
+    "Spidol",
+    "Cat akrilik"
+   ],
+   "materials": [
+    "1 botol plastik bekas",
+    "4 tutup botol untuk kaki",
+    "Lem tembak"
+   ],
+   "steps": [
+    "Buat lubang koin|Potong lubang kecil di sisi botol dengan cutter.",
+    "Pasang kaki|Rekatkan 4 tutup botol sebagai kaki.",
+    "Cat badan|Warnai botol pink dan tambahkan telinga dari kardus.",
+    "Gambar wajah|Beri mata dan hidung dengan spidol."
+   ],
+   "image": "craft_05"
+  },
+  {
+   "id": "6",
+   "title": "Taman Vertikal Botol Gantung",
+   "category": "Botol Plastik",
+   "difficulty": "Sedang",
+   "duration": 45,
+   "emoji": "🌱",
+   "tools": [
+    "Cutter",
+    "Paku",
+    "Tali tambang"
+   ],
+   "materials": [
+    "4 botol plastik bekas",
+    "Tanah",
+    "Bibit sayur atau bunga"
+   ],
+   "steps": [
+    "Potong sisi botol|Buat lubang persegi panjang di satu sisi botol.",
+    "Lubangi untuk tali|Beri lubang di sisi atas dan bawah.",
+    "Isi tanah|Masukkan tanah dan bibit tanaman.",
+    "Gantung|Susun botol bertingkat dengan tali di dinding atau pagar."
+   ],
+   "image": "craft_06"
+  },
+  {
+   "id": "7",
+   "title": "Penyiram Tanaman Otomatis dari Botol",
+   "category": "Botol Plastik",
+   "difficulty": "Mudah",
+   "duration": 15,
+   "emoji": "💧",
+   "tools": [
+    "Paku kecil",
+    "Gunting"
+   ],
+   "materials": [
+    "1 botol plastik bekas",
+    "Pot tanaman"
+   ],
+   "steps": [
+    "Lubangi tutup|Buat 2-3 lubang kecil di tutup botol dengan paku.",
+    "Isi air|Isi botol dengan air sampai penuh dan tutup rapat.",
+    "Tancapkan terbalik|Tancapkan botol terbalik ke tanah pot.",
+    "Pantau|Air akan menetes pelan sehingga tanah tetap lembap."
+   ],
+   "image": "craft_07"
+  },
+  {
+   "id": "8",
+   "title": "Lampu Hias dari Botol Plastik",
+   "category": "Botol Plastik",
+   "difficulty": "Sedang",
+   "duration": 50,
+   "emoji": "💡",
+   "tools": [
+    "Gunting",
+    "Lem tembak",
+    "Cutter"
+   ],
+   "materials": [
+    "Botol plastik bening",
+    "Lampu LED string",
+    "Cat semprot atau kertas warna"
+   ],
+   "steps": [
+    "Potong botol|Potong dasar botol menjadi bentuk bunga atau kelopak.",
+    "Susun kelopak|Rekatkan kelopak berlapis membentuk bunga.",
+    "Pasang lampu|Masukkan lampu LED ke bagian tengah.",
+    "Nyalakan|Gantung atau letakkan di meja sebagai hiasan."
+   ],
+   "image": "craft_08"
+  },
+  {
+   "id": "9",
+   "title": "Tempat Sampah Mini dari Botol",
+   "category": "Botol Plastik",
+   "difficulty": "Mudah",
+   "duration": 20,
+   "emoji": "🗑️",
+   "tools": [
+    "Gunting",
+    "Spidol"
+   ],
+   "materials": [
+    "1 botol plastik besar",
+    "Stiker atau kertas warna"
+   ],
+   "steps": [
+    "Potong botol|Potong bagian atas botol secara melintang.",
+    "Rapikan tepi|Tutup tepi tajam dengan selotip atau lakban kain.",
+    "Hias|Tempel stiker atau kertas warna di badan botol.",
+    "Pakai|Letakkan di meja belajar untuk sampah kertas kecil."
+   ],
+   "image": "craft_09"
+  },
+  {
+   "id": "10",
+   "title": "Rumah Kucing dari Kardus Bekas",
+   "category": "Kardus",
+   "difficulty": "Sedang",
+   "duration": 60,
+   "emoji": "🐱",
+   "tools": [
+    "Cutter",
+    "Penggaris",
+    "Lem tembak"
+   ],
+   "materials": [
+    "Kardus besar",
+    "Kain bekas untuk alas",
+    "Cat"
+   ],
+   "steps": [
+    "Gambar pola|Buat pola dinding dan atap rumah di kardus.",
+    "Potong bagian|Potong dengan cutter, sisakan pintu bulat.",
+    "Rakit|Rekatkan dinding dan atap dengan lem tembak.",
+    "Beri alas|Letakkan kain bekas di dalam agar nyaman."
+   ],
+   "image": "craft_10"
+  },
+  {
+   "id": "11",
+   "title": "Rak Buku Mini dari Kardus",
+   "category": "Kardus",
+   "difficulty": "Sedang",
+   "duration": 50,
+   "emoji": "📚",
+   "tools": [
+    "Cutter",
+    "Penggaris",
+    "Lem"
+   ],
+   "materials": [
+    "Kardus tebal",
+    "Kertas kado"
+   ],
+   "steps": [
+    "Potong papan|Potong kardus menjadi 5 papan sesuai ukuran.",
+    "Rakit kerangka|Rekatkan papan menjadi rak bersekat.",
+    "Perkuat|Tambahkan lapisan kardus di sudut dalam.",
+    "Bungkus|Tutup dengan kertas kado agar rapi."
+   ],
+   "image": "craft_11"
+  },
+  {
+   "id": "12",
+   "title": "Kotak Hadiah Cantik dari Kardus",
+   "category": "Kardus",
+   "difficulty": "Mudah",
+   "duration": 25,
+   "emoji": "🎁",
+   "tools": [
+    "Gunting",
+    "Penggaris",
+    "Lem"
+   ],
+   "materials": [
+    "Kardus tipis",
+    "Kertas warna",
+    "Pita"
+   ],
+   "steps": [
+    "Gambar jaring kotak|Buat pola kotak terbuka di kardus.",
+    "Potong & lipat|Potong dan lipat mengikuti garis.",
+    "Rekatkan|Rekatkan sisi-sisinya dengan lem.",
+    "Hias|Bungkus kertas warna dan ikat dengan pita."
+   ],
+   "image": "craft_12"
+  },
+  {
+   "id": "13",
+   "title": "Bingkai Foto dari Kardus",
+   "category": "Kardus",
+   "difficulty": "Mudah",
+   "duration": 30,
+   "emoji": "🖼️",
+   "tools": [
+    "Gunting",
+    "Lem",
+    "Penggaris"
+   ],
+   "materials": [
+    "Kardus bekas",
+    "Kancing, manik, atau kertas warna"
+   ],
+   "steps": [
+    "Potong dua lembar|Potong dua kardus ukuran sama, satu dilubangi tengahnya.",
+    "Rekatkan|Tempel kedua lembar, sisakan satu sisi untuk foto.",
+    "Hias|Tempel kancing atau kertas warna di bingkai.",
+    "Pasang foto|Masukkan foto dan beri penyangga di belakang."
+   ],
+   "image": "craft_13"
+  },
+  {
+   "id": "14",
+   "title": "Mobil-mobilan Kardus",
+   "category": "Kardus",
+   "difficulty": "Mudah",
+   "duration": 35,
+   "emoji": "🚗",
+   "tools": [
+    "Gunting",
+    "Lem tembak",
+    "Tusuk sate"
+   ],
+   "materials": [
+    "Kardus bekas",
+    "4 tutup botol sebagai roda",
+    "Cat"
+   ],
+   "steps": [
+    "Buat badan mobil|Potong kardus menjadi bentuk mobil.",
+    "Pasang as roda|Tusukkan tusuk sate sebagai as roda.",
+    "Pasang roda|Rekatkan tutup botol di ujung as.",
+    "Cat|Warnai dan beri detail jendela serta lampu."
+   ],
+   "image": "craft_14"
+  },
+  {
+   "id": "15",
+   "title": "Pot Tanaman Kaleng Warna-warni",
+   "category": "Kaleng",
+   "difficulty": "Mudah",
+   "duration": 20,
+   "emoji": "🌼",
+   "tools": [
+    "Paku",
+    "Palu",
+    "Kuas"
+   ],
+   "materials": [
+    "Kaleng bekas",
+    "Cat akrilik",
+    "Tanah dan tanaman"
+   ],
+   "steps": [
+    "Bersihkan kaleng|Cuci dan keringkan, lepas label.",
+    "Lubangi dasar|Buat lubang drainase dengan paku dan palu.",
+    "Cat warna-warni|Cat kaleng dengan warna cerah.",
+    "Tanam|Isi tanah dan tanaman kecil."
+   ],
+   "image": "craft_15"
+  },
+  {
+   "id": "16",
+   "title": "Lilin Aromaterapi dari Kaleng",
+   "category": "Kaleng",
+   "difficulty": "Sedang",
+   "duration": 40,
+   "emoji": "🕯️",
+   "tools": [
+    "Panci",
+    "Sendok kayu"
+   ],
+   "materials": [
+    "Kaleng kecil",
+    "Sisa lilin",
+    "Sumbu lilin",
+    "Minyak aroma"
+   ],
+   "steps": [
+    "Lelehkan lilin|Lelehkan sisa lilin dengan cara dikukus.",
+    "Pasang sumbu|Tegakkan sumbu di tengah kaleng.",
+    "Tuang|Tuang lilin cair dan teteskan minyak aroma.",
+    "Dinginkan|Diamkan sampai mengeras lalu potong sumbu."
+   ],
+   "image": "craft_16"
+  },
+  {
+   "id": "17",
+   "title": "Lampion Kaleng Berlubang",
+   "category": "Kaleng",
+   "difficulty": "Sedang",
+   "duration": 45,
+   "emoji": "🏮",
+   "tools": [
+    "Paku",
+    "Palu",
+    "Spidol"
+   ],
+   "materials": [
+    "Kaleng bekas",
+    "Air untuk dibekukan",
+    "Lilin kecil"
+   ],
+   "steps": [
+    "Isi air & bekukan|Isi kaleng dengan air lalu bekukan di freezer.",
+    "Gambar pola|Gambar pola titik dengan spidol.",
+    "Lubangi|Ketuk paku mengikuti pola.",
+    "Nyalakan|Cairkan es, keringkan, lalu taruh lilin di dalam."
+   ],
+   "image": "craft_17"
+  },
+  {
+   "id": "18",
+   "title": "Celengan Kaleng Anti Ribet",
+   "category": "Kaleng",
+   "difficulty": "Mudah",
+   "duration": 20,
+   "emoji": "💰",
+   "tools": [
+    "Cutter",
+    "Kuas"
+   ],
+   "materials": [
+    "Kaleng bekas bertutup",
+    "Kertas warna",
+    "Lem"
+   ],
+   "steps": [
+    "Buat celah|Buat celah koin pada tutup kaleng.",
+    "Tutup & rapikan|Amplas tepi celah agar tidak tajam.",
+    "Bungkus|Tempel kertas warna di badan kaleng.",
+    "Beri nama|Tulis target tabunganmu di depan."
+   ],
+   "image": "craft_18"
+  },
+  {
+   "id": "19",
+   "title": "Wadah Bumbu Dapur dari Kaleng",
+   "category": "Kaleng",
+   "difficulty": "Mudah",
+   "duration": 25,
+   "emoji": "🧂",
+   "tools": [
+    "Kuas",
+    "Amplas"
+   ],
+   "materials": [
+    "Kaleng kecil bersih",
+    "Cat",
+    "Papan kayu bekas",
+    "Label stiker"
+   ],
+   "steps": [
+    "Bersihkan & amplas|Pastikan bagian dalam bersih dan tidak tajam.",
+    "Cat|Cat bagian luar dan keringkan.",
+    "Tempel label|Tulis nama bumbu di stiker.",
+    "Susun|Rekatkan pada papan kayu agar rapi."
+   ],
+   "image": "craft_19"
+  },
+  {
+   "id": "20",
+   "title": "Boneka Kain Perca",
+   "category": "Kain Perca",
+   "difficulty": "Sedang",
+   "duration": 60,
+   "emoji": "🧸",
+   "tools": [
+    "Gunting kain",
+    "Jarum & benang"
+   ],
+   "materials": [
+    "Kain perca",
+    "Dakron atau kapas bekas",
+    "Kancing untuk mata"
+   ],
+   "steps": [
+    "Gambar pola|Buat pola badan dan kepala boneka.",
+    "Jahit tepi|Jahit dua lembar kain, sisakan celah.",
+    "Isi dakron|Isi boneka sampai gemuk lalu jahit celah.",
+    "Beri wajah|Pasang kancing mata dan jahit senyum."
+   ],
+   "image": "craft_20"
+  },
+  {
+   "id": "21",
+   "title": "Keset Rajut dari Kain Perca",
+   "category": "Kain Perca",
+   "difficulty": "Sedang",
+   "duration": 90,
+   "emoji": "🧶",
+   "tools": [
+    "Gunting",
+    "Jarum rajut besar"
+   ],
+   "materials": [
+    "Kain perca",
+    "Jaring bekas atau karung"
+   ],
+   "steps": [
+    "Potong memanjang|Potong kain menjadi strip panjang.",
+    "Ikat ke jaring|Ikat strip satu per satu pada jaring.",
+    "Rapatkan|Ikat terus sampai penuh dan rapat.",
+    "Rapikan|Potong ujung strip agar rata."
+   ],
+   "image": "craft_21"
+  },
+  {
+   "id": "22",
+   "title": "Bando Kain Perca",
+   "category": "Kain Perca",
+   "difficulty": "Mudah",
+   "duration": 20,
+   "emoji": "🎀",
+   "tools": [
+    "Gunting",
+    "Lem tembak"
+   ],
+   "materials": [
+    "Bando polos",
+    "Kain perca motif"
+   ],
+   "steps": [
+    "Potong kain|Potong kain memanjang selebar bando.",
+    "Lilitkan|Lilitkan kain pada bando dan lem di ujung.",
+    "Buat pita|Gunting kain kecil dan ikat menjadi pita.",
+    "Rekatkan|Tempel pita di sisi bando."
+   ],
+   "image": "craft_22"
+  },
+  {
+   "id": "23",
+   "title": "Sarung Ponsel dari Kain Perca",
+   "category": "Kain Perca",
+   "difficulty": "Mudah",
+   "duration": 30,
+   "emoji": "📱",
+   "tools": [
+    "Gunting",
+    "Jarum & benang"
+   ],
+   "materials": [
+    "Kain perca",
+    "Kancing atau perekat velcro"
+   ],
+   "steps": [
+    "Ukur ponsel|Ukur ponselmu dan beri jarak 1 cm.",
+    "Jahit tiga sisi|Jahit dua lembar kain di tiga sisi.",
+    "Pasang penutup|Pasang kancing atau velcro di bagian atas.",
+    "Hias|Tambahkan bordir atau tempelan kecil."
+   ],
+   "image": "craft_23"
+  },
+  {
+   "id": "24",
+   "title": "Tempat Pensil Kain Perca",
+   "category": "Kain Perca",
+   "difficulty": "Mudah",
+   "duration": 35,
+   "emoji": "✏️",
+   "tools": [
+    "Gunting kain",
+    "Jarum & benang"
+   ],
+   "materials": [
+    "Kain perca",
+    "Resleting bekas"
+   ],
+   "steps": [
+    "Potong kain|Potong dua persegi panjang kain.",
+    "Pasang resleting|Jahit resleting di sisi panjang.",
+    "Jahit sisi|Jahit sisi kiri dan kanan.",
+    "Balik|Balik kain sehingga jahitan di dalam."
+   ],
+   "image": "craft_24"
+  },
+  {
+   "id": "25",
+   "title": "Bunga Hias dari Sedotan",
+   "category": "Sedotan Plastik",
+   "difficulty": "Mudah",
+   "duration": 30,
+   "emoji": "🌸",
+   "tools": [
+    "Gunting",
+    "Lem tembak"
+   ],
+   "materials": [
+    "Sedotan plastik warna-warni",
+    "Kawat atau sedotan hijau"
+   ],
+   "steps": [
+    "Gunting kelopak|Potong sedotan menjadi bagian pendek lalu gunting ujungnya.",
+    "Susun kelopak|Rekatkan membentuk bunga.",
+    "Buat tangkai|Pasang kawat atau sedotan hijau.",
+    "Rangkai|Susun beberapa bunga di vas."
+   ],
+   "image": "craft_25"
+  },
+  {
+   "id": "26",
+   "title": "Tempat Pensil Anyaman Sedotan",
+   "category": "Sedotan Plastik",
+   "difficulty": "Sedang",
+   "duration": 50,
+   "emoji": "🖍️",
+   "tools": [
+    "Gunting",
+    "Lem"
+   ],
+   "materials": [
+    "Sedotan plastik",
+    "Gelas plastik bekas"
+   ],
+   "steps": [
+    "Siapkan sedotan|Potong sedotan sama panjang.",
+    "Rekatkan tegak|Tempel sedotan tegak di sekeliling gelas.",
+    "Anyam|Anyam sedotan lain melintang.",
+    "Kunci|Rekatkan ujung dan rapikan."
+   ],
+   "image": "craft_26"
+  },
+  {
+   "id": "27",
+   "title": "Gantungan Kunci Sedotan",
+   "category": "Sedotan Plastik",
+   "difficulty": "Mudah",
+   "duration": 20,
+   "emoji": "🔑",
+   "tools": [
+    "Gunting"
+   ],
+   "materials": [
+    "Sedotan warna-warni",
+    "Gantungan kunci",
+    "Benang"
+   ],
+   "steps": [
+    "Potong manik|Potong sedotan menjadi ruas pendek.",
+    "Rangkai|Masukkan ke benang berselang-seling warna.",
+    "Ikat|Ikat ke gantungan kunci.",
+    "Rapikan|Potong sisa benang."
+   ],
+   "image": "craft_27"
+  },
+  {
+   "id": "28",
+   "title": "Hiasan Dinding Bintang Sedotan",
+   "category": "Sedotan Plastik",
+   "difficulty": "Sedang",
+   "duration": 40,
+   "emoji": "⭐",
+   "tools": [
+    "Gunting",
+    "Lem tembak"
+   ],
+   "materials": [
+    "Sedotan plastik",
+    "Benang"
+   ],
+   "steps": [
+    "Potong sedotan|Potong menjadi 5 bagian sama panjang.",
+    "Rangkai|Hubungkan dengan benang membentuk bintang.",
+    "Tambah hiasan|Tempel manik atau glitter.",
+    "Gantung|Beri tali dan gantung di dinding."
+   ],
+   "image": "craft_28"
+  },
+  {
+   "id": "29",
+   "title": "Kalung Manik dari Sedotan",
+   "category": "Sedotan Plastik",
+   "difficulty": "Mudah",
+   "duration": 25,
+   "emoji": "📿",
+   "tools": [
+    "Gunting"
+   ],
+   "materials": [
+    "Sedotan warna",
+    "Tali"
+   ],
+   "steps": [
+    "Gunting manik|Potong sedotan menjadi ruas 1 cm.",
+    "Susun|Masukkan ke tali sesuai pola warna.",
+    "Ikat|Ikat ujung tali.",
+    "Kenakan|Pakai kalung atau jadikan hadiah."
+   ],
+   "image": "craft_29"
+  },
+  {
+   "id": "30",
+   "title": "Miniatur Perahu Sedotan",
+   "category": "Sedotan Plastik",
+   "difficulty": "Sedang",
+   "duration": 45,
+   "emoji": "⛵",
+   "tools": [
+    "Gunting",
+    "Lem tembak"
+   ],
+   "materials": [
+    "Sedotan",
+    "Kertas untuk layar"
+   ],
+   "steps": [
+    "Rakit dasar|Rekatkan sedotan berderet menjadi rakit.",
+    "Pasang tiang|Tancapkan sedotan tegak di tengah.",
+    "Buat layar|Tempel kertas segitiga.",
+    "Uji|Apungkan di baskom air."
+   ],
+   "image": "craft_30"
+  },
+  {
+   "id": "31",
+   "title": "Magnet Kulkas dari Tutup Botol",
+   "category": "Tutup Botol",
+   "difficulty": "Mudah",
+   "duration": 20,
+   "emoji": "🧲",
+   "tools": [
+    "Lem tembak",
+    "Cat"
+   ],
+   "materials": [
+    "Tutup botol",
+    "Magnet kecil",
+    "Kertas atau stiker"
+   ],
+   "steps": [
+    "Bersihkan|Cuci tutup botol dan keringkan.",
+    "Cat/hias|Cat atau tempel stiker di bagian atas.",
+    "Rekatkan magnet|Lem magnet di sisi dalam.",
+    "Tempel|Pasang di pintu kulkas."
+   ],
+   "image": "craft_31"
+  },
+  {
+   "id": "32",
+   "title": "Mozaik Tutup Botol",
+   "category": "Tutup Botol",
+   "difficulty": "Sedang",
+   "duration": 90,
+   "emoji": "🎨",
+   "tools": [
+    "Lem tembak"
+   ],
+   "materials": [
+    "Tutup botol aneka warna",
+    "Papan atau kardus"
+   ],
+   "steps": [
+    "Gambar sketsa|Buat sketsa di papan.",
+    "Pilah warna|Kelompokkan tutup menurut warna.",
+    "Tempel|Rekatkan sesuai sketsa.",
+    "Pajang|Gantung di dinding."
+   ],
+   "image": "craft_32"
+  },
+  {
+   "id": "33",
+   "title": "Mobil Mini dari Tutup Botol",
+   "category": "Tutup Botol",
+   "difficulty": "Sedang",
+   "duration": 40,
+   "emoji": "🚙",
+   "tools": [
+    "Lem tembak",
+    "Tusuk sate"
+   ],
+   "materials": [
+    "Tutup botol",
+    "Botol kecil"
+   ],
+   "steps": [
+    "Siapkan badan|Gunakan botol kecil sebagai badan.",
+    "Pasang as|Tempel tusuk sate di bawah.",
+    "Pasang roda|Pasang tutup botol sebagai roda.",
+    "Hias|Cat dan tambahkan lampu."
+   ],
+   "image": "craft_33"
+  },
+  {
+   "id": "34",
+   "title": "Alas Gelas dari Tutup Botol",
+   "category": "Tutup Botol",
+   "difficulty": "Mudah",
+   "duration": 35,
+   "emoji": "🥤",
+   "tools": [
+    "Lem",
+    "Gunting"
+   ],
+   "materials": [
+    "Tutup botol",
+    "Karton bulat"
+   ],
+   "steps": [
+    "Susun|Tata tutup botol berbentuk lingkaran.",
+    "Rekatkan|Lem tutup ke karton.",
+    "Lapisi|Beri lapisan kain di bagian bawah.",
+    "Gunakan|Pakai sebagai alas gelas."
+   ],
+   "image": "craft_34"
+  },
+  {
+   "id": "35",
+   "title": "Bunga Tutup Botol",
+   "category": "Tutup Botol",
+   "difficulty": "Mudah",
+   "duration": 25,
+   "emoji": "🌻",
+   "tools": [
+    "Lem tembak",
+    "Cat"
+   ],
+   "materials": [
+    "Tutup botol",
+    "Kawat atau sedotan"
+   ],
+   "steps": [
+    "Cat kelopak|Cat tutup botol warna cerah.",
+    "Rangkai|Rekatkan membentuk bunga.",
+    "Pasang tangkai|Rekatkan pada sedotan.",
+    "Pajang|Letakkan di vas."
+   ],
+   "image": "craft_35"
+  },
+  {
+   "id": "36",
+   "title": "Tempat Kunci Dinding Tutup Botol",
+   "category": "Tutup Botol",
+   "difficulty": "Sedang",
+   "duration": 45,
+   "emoji": "🪝",
+   "tools": [
+    "Lem tembak",
+    "Paku"
+   ],
+   "materials": [
+    "Papan kayu",
+    "Tutup botol",
+    "Paku kecil"
+   ],
+   "steps": [
+    "Cat papan|Warnai papan dengan cat favorit.",
+    "Tempel tutup|Rekatkan tutup botol sebagai hiasan.",
+    "Pasang paku|Tancapkan paku kecil sebagai gantungan.",
+    "Pasang dinding|Gantung di dekat pintu."
+   ],
+   "image": "craft_36"
+  },
+  {
+   "id": "37",
+   "title": "Keranjang Anyaman Koran",
+   "category": "Koran Bekas",
+   "difficulty": "Sedang",
+   "duration": 80,
+   "emoji": "🧺",
+   "tools": [
+    "Gunting",
+    "Lem"
+   ],
+   "materials": [
+    "Koran bekas",
+    "Lem kertas"
+   ],
+   "steps": [
+    "Gulung koran|Gulung koran menjadi tabung kecil.",
+    "Anyam dasar|Anyam gulungan menjadi alas.",
+    "Tinggikan|Tekuk dan anyam ke atas.",
+    "Lapisi|Lapisi dengan lem atau pernis."
+   ],
+   "image": "craft_37"
+  },
+  {
+   "id": "38",
+   "title": "Vas Bunga dari Koran",
+   "category": "Koran Bekas",
+   "difficulty": "Sedang",
+   "duration": 60,
+   "emoji": "💐",
+   "tools": [
+    "Gunting",
+    "Kuas"
+   ],
+   "materials": [
+    "Koran bekas",
+    "Botol bekas sebagai cetakan",
+    "Lem"
+   ],
+   "steps": [
+    "Sobek koran|Sobek menjadi potongan kecil.",
+    "Tempel|Tempel potongan di botol dengan lem.",
+    "Lapisi|Beri 3-4 lapis hingga tebal.",
+    "Cat/pernis|Beri pernis agar kuat."
+   ],
+   "image": "craft_38"
+  },
+  {
+   "id": "39",
+   "title": "Kotak Penyimpanan Koran",
+   "category": "Koran Bekas",
+   "difficulty": "Mudah",
+   "duration": 40,
+   "emoji": "🗃️",
+   "tools": [
+    "Gunting",
+    "Lem"
+   ],
+   "materials": [
+    "Koran",
+    "Kardus bekas"
+   ],
+   "steps": [
+    "Siapkan kardus|Gunakan kardus sebagai kerangka.",
+    "Tempel koran|Rekatkan lembar koran di luar.",
+    "Beri lapisan|Beri lapisan lem tipis.",
+    "Tata|Gunakan untuk menyimpan peralatan kecil."
+   ],
+   "image": "craft_39"
+  },
+  {
+   "id": "40",
+   "title": "Perahu & Burung Origami Koran",
+   "category": "Koran Bekas",
+   "difficulty": "Mudah",
+   "duration": 15,
+   "emoji": "🕊️",
+   "tools": [
+    "Tidak ada"
+   ],
+   "materials": [
+    "Koran bekas"
+   ],
+   "steps": [
+    "Potong persegi|Potong koran menjadi persegi.",
+    "Lipat dasar|Lipat sesuai pola origami.",
+    "Bentuk|Buka dan rapikan hingga berbentuk.",
+    "Hias|Gunakan sebagai dekorasi."
+   ],
+   "image": "craft_40"
+  },
+  {
+   "id": "41",
+   "title": "Topi Pesta dari Koran",
+   "category": "Koran Bekas",
+   "difficulty": "Mudah",
+   "duration": 20,
+   "emoji": "🎩",
+   "tools": [
+    "Gunting",
+    "Lem"
+   ],
+   "materials": [
+    "Koran bekas",
+    "Pita"
+   ],
+   "steps": [
+    "Potong setengah lingkaran|Potong koran berbentuk kipas.",
+    "Gulung|Gulung menjadi kerucut.",
+    "Rekatkan|Lem sisi pertemuan.",
+    "Hias|Beri pita atau pompom."
+   ],
+   "image": "craft_41"
+  },
+  {
+   "id": "42",
+   "title": "Tempat Pensil Gulungan Koran",
+   "category": "Koran Bekas",
+   "difficulty": "Mudah",
+   "duration": 35,
+   "emoji": "✏️",
+   "tools": [
+    "Gunting",
+    "Lem"
+   ],
+   "materials": [
+    "Koran",
+    "Kaleng atau gelas"
+   ],
+   "steps": [
+    "Gulung koran|Gulung menjadi batang tipis.",
+    "Tempel|Rekatkan di sekeliling gelas.",
+    "Warnai|Cat batang sesuai selera.",
+    "Gunakan|Isi dengan alat tulis."
+   ],
+   "image": "craft_42"
+  }
+ ]
+}
